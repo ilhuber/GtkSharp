@@ -56,7 +56,7 @@
   <attr path="/api/namespace/object[@cname='GtkSourceLanguageManager']/method[@name='GetLanguageIds']/return-type" name="owned">true</attr>
   <attr path="/api/namespace/object[@cname='GtkSourceLanguageManager']/method[@name='GetLanguageIds']/return-type" name="elements_owned">true</attr>
   <attr path="/api/namespace/object[@cname='GtkSourceLanguageManager']/method[@name='GetSearchPath']/return-type" name="null_term_array">true</attr>
-  <attr path="/api/namespace/object[@cname='GtkSourceLanguageManager']/method[@name='GetSearchPath']/return-type" name="owned">true</attr>
+  <attr path="/api/namespace/object[@cname='GtkSourceLanguageManager']/method[@name='GetSearchPath']/return-type" name="owned">false</attr>
   <attr path="/api/namespace/object[@cname='GtkSourceLanguageManager']/method[@name='GetSearchPath']/return-type" name="elements_owned">true</attr>
   <attr path="/api/namespace/object[@cname='GtkSourceLanguageManager']/method[@name='SetSearchPath']/*/*[@name='dirs']" name="null_term_array">true</attr>
   <attr path="/api/namespace/object[@cname='GtkSourceLanguage']/method[@name='GetGlobs']/return-type" name="null_term_array">true</attr>
